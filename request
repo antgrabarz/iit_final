@@ -1,0 +1,1 @@
+curl "http://localhost:5678/webhook-test/analyse?raw=MKyDNa8N&raw=MjU5QRFX"
